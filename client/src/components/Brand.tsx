@@ -11,13 +11,12 @@ const navigation = [
 
 export function Seal({ className = "" }: { className?: string }) {
   return (
-    <svg className={className} viewBox="0 0 64 64" fill="none" aria-hidden="true">
-      <circle cx="32" cy="32" r="27.5" stroke="currentColor" strokeOpacity=".58" />
-      <circle cx="32" cy="32" r="22" stroke="currentColor" strokeOpacity=".25" strokeDasharray="1 4" />
-      <path d="M32 44c-9-6-13-12-12-18 5 1 9 5 12 11 3-6 7-10 12-11 1 6-3 12-12 18Z" stroke="currentColor" strokeWidth="1.3" />
-      <path d="M32 38c-5-4-7-9-5-14 3 2 5 5 5 9 1-4 3-7 6-9 2 5 0 10-6 14ZM22 42l-5 4m25-4 5 4M32 17v-4m-14 7-3-3m31 3 3-3" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
-      <circle cx="32" cy="32" r="2" fill="currentColor" />
-    </svg>
+    <img
+      src="/images/icon.png"
+      alt="Anazabeth Fantasy"
+      className={className}
+      style={{ objectFit: "contain", borderRadius: "50%" }}
+    />
   );
 }
 
