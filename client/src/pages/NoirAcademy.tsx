@@ -170,15 +170,13 @@ export default function NoirAcademy() {
             </div>
             <a
               className="button button-gold"
-              href="https://t.me/"
-              target="_blank"
-              rel="noreferrer"
+              href="/downloads/7-hidden-truths.pdf"
+              download="7-Hidden-Truths-About-Women-in-Holy-Bible.pdf"
             >
-              Request the free PDF <ArrowUpRight size={15} />
+              Download the free PDF <ArrowUpRight size={15} />
             </a>
             <small className="availability-note">
-              Telegram destination is a placeholder; add your official channel
-              link.
+              Free PDF resource · Instant download.
             </small>
           </div>
         </section>
