@@ -3,8 +3,8 @@ import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, Sparkles } from "lucide-
 import { Link } from "wouter";
 import { Eyebrow, OrnateRule, PageShell, Seal } from "../components/Brand";
 
-const hero = "/manus-storage/public/async-images/DJr9Y3GsBg3xHXIr9NCFuL/image-1.webp";
-const guideImage = "/manus-storage/public/async-images/DJr9Y3GsBg3xHXIr9NCFuL/image-2.webp";
+const hero = "/images/image-1.webp";
+const guideImage = "/images/image-2.webp";
 
 function CommunityForm() {
   const [submitted, setSubmitted] = useState(false);
