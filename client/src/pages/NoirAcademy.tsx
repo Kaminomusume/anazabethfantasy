@@ -245,7 +245,7 @@ export default function NoirAcademy() {
           </div>
           <div className="study-copy">
             <Eyebrow number="04 / STUDY AESTHETIC">
-              A ritual of attention
+             Discover Your Chapter
             </Eyebrow>
             <h2>
               Make room for
